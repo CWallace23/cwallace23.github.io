@@ -68,5 +68,5 @@ refreshButton.addEventListener('click', displayRandomcombo);
 // Display a random image and text when the page loads
 window.addEventListener('load', displayRandomcombo);
 
-let TotalTalks=length[talkCategory]*length[talkSource]*length[talkMaths]*length[talkConnection]*length[talkHelper]*length[talkPreparation]*length[talkAudience]*length[talkJoke]*length[talkTitle]*length[talkProblem]*length[talkStyle]*length[talkPrompt]*length[talkTask]*length[talkReassurance];
-document.getElementById('talkTotal').innerHTML=TotalTalks;
+let x = length[talkCategory] * length[talkSource] * length[talkMaths]*length[talkConnection]*length[talkHelper]*length[talkPreparation]*length[talkAudience]*length[talkJoke]*length[talkTitle]*length[talkProblem]*length[talkStyle]*length[talkPrompt]*length[talkTask]*length[talkReassurance];
+document.getElementById("demo").innerHTML = x;
