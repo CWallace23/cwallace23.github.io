@@ -18,6 +18,8 @@ const talkJoke = ['leaving a proof as an exercise for the reader', 'a margin bei
 
 const talkProblem = ['the microphone breaking', 'my demo going wrong', 'my slide transitions outpacing me', 'running out of time', 'realising I uploaded the wrong slides', 'forgetting the script halfway through', 'the calculation not quite working out', 'placeholder1', 'placeholder2', 'placeholder3']
 
+const talkReassurance = ['my mathscot', 'the multitool on my keyring', 'all my friends', '1', '2', '3', '4', '5', 'endless puns at my disposal', 'boundless self confidence']
+
 const talkStyle = ['confident', 'very loud', 'well-rehearsed', 'a bit nervous', 'hilarious', 'a bit too fast', 'commanding', 'excitable', 'calm', 'memorable']
 
 const talkPrompt = ['check out my YouTube channel', 'read this book', 'look at my blog', 'visit my website', 'solve this puzzle', 'enter my competition competition', 'taste my Bakeoff cake', 'check out my online shop', 'write their own Mathsjam talk', 'placeholder1']
@@ -40,6 +42,7 @@ function displayRandomcombo() {
     const textEleventh = document.getElementById('talkSty');
     const textTwelfth = document.getElementById('talkProm');
     const textThirteenth = document.getElementById('talkTas');
+    const textFourteenth = document.getElementById('talkRea');
 
     textFirst.textContent = talkCategory[randomised[1]];
     textSecond.textContent = talkSource[randomised[2]];
@@ -54,6 +57,7 @@ function displayRandomcombo() {
     textEleventh.textContent = talkStyle[randomised[11]];
     textTwelfth.textContent = talkPrompt[randomised[12]];
     textThirteenth.textContent = talkTask[randomised[13]];
+    textFourteenth.textContent = talkReassurance[randomised[14]];
 
 }
 
@@ -63,3 +67,6 @@ refreshButton.addEventListener('click', displayRandomcombo);
 
 // Display a random image and text when the page loads
 window.addEventListener('load', displayRandomcombo);
+
+let TotalTalks=length[talkCategory]*length[talkSource]*length[talkMaths]*length[talkConnection]*length[talkHelper]*length[talkPreparation]*length[talkAudience]*length[talkJoke]*length[talkTitle]*length[talkProblem]*length[talkStyle]*length[talkPrompt]*length[talkTask]*length[talkReassurance];
+document.getElementById('talkTotal').innerHTML=TotalTalks;
