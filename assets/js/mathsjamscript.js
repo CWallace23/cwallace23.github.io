@@ -2,7 +2,7 @@ const talkCategory = [ 'take a fun idea to its absolute limit', 'show you how to
 
 const talkSource = ['reading an old book', 'reading an old paper', 'eating', 'in someone else\'s MathsJam talk', 'in my classroom', 'in a charity shop', 'on social media', 'on holiday', 'in my house', 'out in nature']
 
-const talkMaths=['about combinatorics', 'about units', 'about graph theory', 'about probability', 'about control theory', 'a meta talk about Mathsjam talks', 'about modelling', 'exploring data I found online', 'based on some truly arcane maths', 'about physics']
+const talkMaths=['about combinatorics', 'about units', 'about graph theory', 'about probability', 'about control theory', 'a meta talk about Mathsjam talks', 'about modelling', 'exploring data I found online', 'based on some truly arcane maths', 'about physics'];
 
 const talkConnection=['food', 'infrastructure', 'crafting', 'children\'s toys', 'origami', 'my job', 'an 80s TV show', 'space', 'an 80s video game', 'puzzles'];
 
@@ -16,19 +16,19 @@ const talkAudience = ['people who came to MathsJam in 2018', 'people who also ha
 
 const talkJoke = ['leaving a proof as an exercise for the reader', 'a margin being too narrow for something', 'a proof by Mathsjam', 'how over-publicised Chalkdust is', 'Matt Parker\'s obsession with road signs', 'something that happened in a Mathsjam talk three years ago', 'placeholder1', 'placeholder2', 'placeholder3', 'placeholder4'];
 
-const talkProblem = ['the microphone breaking', 'my demo going wrong', 'my slide transitions outpacing me', 'running out of time', 'realising I uploaded the wrong slides', 'forgetting the script halfway through', 'the calculation not quite working out', 'placeholder1', 'placeholder2', 'placeholder3']
+const talkProblem = ['the microphone breaking', 'my demo going wrong', 'my slide transitions outpacing me', 'running out of time', 'realising I uploaded the wrong slides', 'forgetting the script halfway through', 'the calculation not quite working out', 'placeholder1', 'placeholder2', 'placeholder3'];
 
-const talkReassurance = ['my mathscot', 'the multitool on my keyring', 'all my friends', '1', '2', '3', '4', '5', 'endless puns at my disposal', 'boundless self confidence']
+const talkReassurance = ['my mathscot', 'the multitool on my keyring', 'all my friends', '1', '2', '3', '4', '5', 'endless puns at my disposal', 'boundless self confidence'];
 
-const talkStyle = ['confident', 'very loud', 'well-rehearsed', 'a bit nervous', 'hilarious', 'a bit too fast', 'commanding', 'excitable', 'calm', 'memorable']
+const talkStyle = ['confident', 'very loud', 'well-rehearsed', 'a bit nervous', 'hilarious', 'a bit too fast', 'commanding', 'excitable', 'calm', 'memorable'];
 
-const talkPrompt = ['check out my YouTube channel', 'read this book', 'look at my blog', 'visit my website', 'solve this puzzle', 'enter my competition competition', 'taste my Bakeoff cake', 'check out my online shop', 'write their own Mathsjam talk', 'placeholder1']
+const talkPrompt = ['check out my YouTube channel', 'read this book', 'look at my blog', 'visit my website', 'solve this puzzle', 'enter my competition competition', 'taste my Bakeoff cake', 'check out my online shop', 'write their own Mathsjam talk', 'placeholder1'];
 
-const talkTask = ['Chalkdust', 'the Finite Group', 'the Aperiodical', 'the MathsJam Jam', 'the Pseudorandom Ensemble', 'Mathsworld', 'Maths Week', 'their monthly MathsJam', 'Gathering for Gardiner', 'MathsGear']
+const talkTask = ['Chalkdust', 'the Finite Group', 'the Aperiodical', 'the MathsJam Jam', 'the Pseudorandom Ensemble', 'Mathsworld', 'Maths Week', 'their monthly MathsJam', 'Gathering for Gardiner', 'MathsGear'];
 
 // Function to display a random image and its associated text
 function displayRandomcombo() {
-    const randomised = Array.from({length:14}, () => Math.floor(Math.random() * 10));
+    const randomised = Array.from({length:15}, () => Math.floor(Math.random() * 10));
     const textFirst = document.getElementById('talkCat');
     const textSecond = document.getElementById('talkSou');
     const textThird = document.getElementById('talkMat');
@@ -67,6 +67,3 @@ refreshButton.addEventListener('click', displayRandomcombo);
 
 // Display a random image and text when the page loads
 window.addEventListener('load', displayRandomcombo);
-
-let x = length[talkCategory] * length[talkSource] * length[talkMaths]*length[talkConnection]*length[talkHelper]*length[talkPreparation]*length[talkAudience]*length[talkJoke]*length[talkTitle]*length[talkProblem]*length[talkStyle]*length[talkPrompt]*length[talkTask]*length[talkReassurance];
-document.getElementById("demo").innerHTML = x;
