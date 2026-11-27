@@ -8,13 +8,13 @@ const talkConnection=['food', 'infrastructure', 'crafting', 'children\'s toys', 
 
 const talkHelper = ['Desmos', 'Geogebra', 'Ice Col Beveridge', 'my students', 'AI', 'everyone at Mathsjam', 'all my free time', 'lots of annual leave', 'my superior intellect', 'some elaborate Python code'];
 
-const talkTitle = ['a meme', 'a reference to a really old song', 'deliberately vague to give me more time to prepare', 'simple and to the point', 'too long to fit neatly on the programme', 'an in-joke that two people will get (and they\'ll love it)', 'a pun', 'only distantly connected to the rest of the talk', 'clickbait', 'placeholder1'];
+const talkTitle = ['a meme', 'a reference to a really old song', 'deliberately vague to give me more time to prepare', 'simple and to the point', 'too long to fit neatly on the programme', 'an in-joke that two people will get (and they\'ll love it)', 'a pun', 'only distantly connected to the rest of the talk', 'clickbait', 'cryptic'];
 
-const talkPreparation = ['shiny fancy Javascript slides', 'something clever on the visualiser', 'a high-stakes live demonstration', 'some basic Beamer slides', 'no slides, I\'ll just talk', 'physical prop(s)', 'a geogebra applet', 'noughties style Powerpoint slides (WordArt galore)', '5000 slides, I\'ll talk fast', 'minimally'];
+const talkPreparation = ['shiny fancy Javascript slides', 'something clever on the visualiser', 'a high-stakes live demonstration', 'some basic Beamer slides', 'no slides, I\'ll just talk', 'physical props', 'a geogebra applet', 'noughties style Powerpoint slides (WordArt galore)', '5000 slides, I\'ll talk fast', 'minimally'];
 
-const talkAudience = ['people who came to MathsJam in 2018', 'people who also have exactly my job', 'anyone over the age of 35', 'maths teachers', 'me', 'Doctor Who fans', 'all mathematicians!', 'anyone who loves numbers', 'my fellow enthusiasts', 'my fellow nerds'];
+const talkAudience = ['people who came to MathsJam in 2018', 'people who also have exactly my job', 'anyone over the age of 35', 'maths teachers', 'me', 'sci fi fans', 'all mathematicians!', 'anyone who loves numbers', 'my fellow enthusiasts', 'my fellow nerds'];
 
-const talkJoke = ['leaving a proof as an exercise for the reader', 'a margin being too narrow for something', 'a proof by Mathsjam', 'how over-publicised Chalkdust is', 'Matt Parker\'s obsession with road signs', 'something that happened in a Mathsjam talk three years ago', 'placeholder1', 'placeholder2', 'placeholder3', 'placeholder4'];
+const talkJoke = ['leaving a proof as an exercise for the reader', 'a margin being too narrow for something', 'a proof by Mathsjam', 'how over-publicised Chalkdust is', 'Matt Parker\'s obsession with road signs', 'something that happened in a Mathsjam talk three years ago', 'Star Trek', 'placeholder1', 'placeholder2', 'placeholder3'];
 
 const talkProblem = ['the microphone breaking', 'my demo going wrong', 'my slide transitions outpacing me', 'running out of time', 'realising I uploaded the wrong slides', 'forgetting the script halfway through', 'the calculation not quite working out', 'placeholder1', 'placeholder2', 'placeholder3'];
 
